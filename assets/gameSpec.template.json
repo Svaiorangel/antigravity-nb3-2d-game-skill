@@ -1,0 +1,23 @@
+{
+  "canvas": {
+    "logicalWidth": 1280,
+    "logicalHeight": 720,
+    "horizonY": 440,
+    "skyParallax": 0.25,
+    "floorParallax": 1.0
+  },
+  "player": {
+    "moveSpeedX": 320,
+    "moveSpeedZ": 210,
+    "jumpVelocity": 620,
+    "gravity": 1650,
+    "inputBufferMs": 140,
+    "animations": {
+      "idle": { "frames": ["hero_idle"], "frameMs": 180, "loop": true },
+      "walk": { "frames": ["hero_walk_00", "hero_walk_01", "hero_walk_02", "hero_walk_03"], "frameMs": 110, "loop": true },
+      "windup": { "frames": ["hero_windup"], "frameMs": 95, "loop": false, "next": "active" },
+      "active": { "frames": ["hero_attack"], "frameMs": 85, "loop": false, "next": "recovery" },
+      "recovery": { "frames": ["hero_idle"], "frameMs": 110, "loop": false, "next": "idle" }
+    }
+  }
+}
